@@ -6,6 +6,7 @@ export default {
     orders: 'Orders',
     finance: 'Finance',
     demandForecast: 'Demand Forecast',
+    restocking: 'Restocking',
     companyName: 'Catalyst Components',
     subtitle: 'Inventory Management System'
   },
@@ -106,6 +107,22 @@ export default {
     title: 'Orders',
     description: 'View and manage customer orders',
     allOrders: 'All Orders',
+    submittedOrders: {
+      title: 'Submitted Orders',
+      empty: 'No restocking orders submitted yet',
+      itemsCount: '{count} items',
+      leadTime: '{days} days',
+      table: {
+        orderNumber: 'Order Number',
+        items: 'Items',
+        totalValue: 'Total Value',
+        submitted: 'Submitted',
+        leadTime: 'Lead Time',
+        expectedDelivery: 'Expected Delivery',
+        status: 'Status'
+      },
+      status: { submitted: 'Submitted' }
+    },
     totalOrders: 'Total Orders',
     totalRevenue: 'Total Revenue',
     avgOrderValue: 'Avg Order Value',
@@ -324,5 +341,37 @@ export default {
     filter: 'Filter',
     export: 'Export',
     items: 'items'
+  },
+
+  // Restocking
+  restocking: {
+    title: 'Restocking',
+    description: 'Plan restocking purchases within a budget',
+    budget: 'Budget',
+    totalCost: 'Total Cost',
+    remainingBudget: 'Remaining Budget',
+    leadTime: 'Lead Time',
+    days: '{days} days',
+    recommendations: 'Recommended Items',
+    empty: 'No items can be funded at this budget',
+    zeroBudget: 'Increase the budget to see recommendations',
+    placeOrder: 'Place Order',
+    placingOrder: 'Placing order...',
+    partial: 'Partially funded',
+    full: 'Fully funded',
+    orderPlaced: 'Order {orderNumber} placed. Lead time: {days} days.',
+    orderFailed: 'Failed to place order',
+    loadFailed: 'Failed to load recommendations',
+    table: {
+      sku: 'SKU',
+      name: 'Item',
+      trend: 'Trend',
+      shortfall: 'Shortfall',
+      quantity: 'Order Qty',
+      unitCost: 'Unit Cost',
+      lineCost: 'Line Cost',
+      leadTime: 'Lead Time',
+      funding: 'Funding'
+    }
   }
 }

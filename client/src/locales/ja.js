@@ -6,6 +6,7 @@ export default {
     orders: '注文',
     finance: '財務',
     demandForecast: '需要予測',
+    restocking: '補充発注',
     companyName: '触媒コンポーネンツ',
     subtitle: '在庫管理システム'
   },
@@ -106,6 +107,22 @@ export default {
     title: '注文',
     description: '顧客注文の表示と管理',
     allOrders: 'すべての注文',
+    submittedOrders: {
+      title: '送信済み注文',
+      empty: '送信済みの補充注文はありません',
+      itemsCount: '{count}件',
+      leadTime: '{days}日',
+      table: {
+        orderNumber: '注文番号',
+        items: '品目',
+        totalValue: '合計金額',
+        submitted: '送信日',
+        leadTime: 'リードタイム',
+        expectedDelivery: '納品予定日',
+        status: 'ステータス'
+      },
+      status: { submitted: '送信済み' }
+    },
     totalOrders: '総注文数',
     totalRevenue: '総収益',
     avgOrderValue: '平均注文額',
@@ -378,5 +395,37 @@ export default {
     'Premier Industries': 'プレミア工業',
     'Stellar Components Ltd': 'ステラコンポーネンツ',
     'Dynamic Systems Ltd': 'ダイナミックシステムズ'
+  },
+
+  // Restocking
+  restocking: {
+    title: '補充発注',
+    description: '予算内で補充購入を計画',
+    budget: '予算',
+    totalCost: '合計費用',
+    remainingBudget: '残り予算',
+    leadTime: 'リードタイム',
+    days: '{days}日',
+    recommendations: '推奨品目',
+    empty: 'この予算では発注できる品目がありません',
+    zeroBudget: '推奨を表示するには予算を増やしてください',
+    placeOrder: '発注する',
+    placingOrder: '発注中...',
+    partial: '一部のみ充足',
+    full: '全量充足',
+    orderPlaced: '注文 {orderNumber} を発注しました。リードタイム: {days}日',
+    orderFailed: '発注に失敗しました',
+    loadFailed: '推奨の読み込みに失敗しました',
+    table: {
+      sku: 'SKU',
+      name: '品目',
+      trend: 'トレンド',
+      shortfall: '不足数',
+      quantity: '発注数量',
+      unitCost: '単価',
+      lineCost: '明細金額',
+      leadTime: 'リードタイム',
+      funding: '充足状況'
+    }
   }
 }
