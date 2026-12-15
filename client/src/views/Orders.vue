@@ -55,7 +55,7 @@
                   {{ t('orders.submittedOrders.itemsCount', { count: order.items.length }) }}
                   <div class="item-meta">{{ itemsSummary(order) }}</div>
                 </td>
-                <td><strong>{{ currencySymbol }}{{ order.total_value.toLocaleString() }}</strong></td>
+                <td><strong>{{ currencySymbol }}{{ order.total_value.toLocaleString(undefined, { minimumFractionDigits: 2, maximumFractionDigits: 2 }) }}</strong></td>
                 <td>{{ formatDate(order.submitted_date) }}</td>
                 <td>{{ t('orders.submittedOrders.leadTime', { days: order.lead_time_days }) }}</td>
                 <td>{{ formatDate(order.expected_delivery) }}</td>
